@@ -1,0 +1,13 @@
+[package]
+name = "gpu_cpu_pipeline_03"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+wgpu = "30.0.0"
+pollster = "0.4.0"
+winit = "0.30.13"
+env_logger = "0.11.11"
+log = "0.4.33"
+anyhow = "1.0.103"
+bytemuck = { version = "1.25.0", features = ["derive"] }
